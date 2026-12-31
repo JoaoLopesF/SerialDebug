@@ -116,7 +116,7 @@
 
 	#include <vector>
 
-	using namespace std;
+	using std::vector;
 
 #else // This Arduino arch is not compatible with std::vector
 
